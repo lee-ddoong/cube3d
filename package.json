@@ -1,0 +1,14 @@
+{
+  "name": "cube3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "휴대폰에서 손가락으로 돌리는 단계별 3D 큐브 퍼즐 (3×3~9×9, 초보자 힌트)",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=game.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "three": "0.187.0"
+  }
+}
