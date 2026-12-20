@@ -1,5 +1,5 @@
 {
-  "name": "cube-3d",
+  "name": "cube3d",
   "version": "1.0.0",
   "private": true,
   "description": "휴대폰에서 손가락으로 돌리는 단계별 3D 큐브 퍼즐 (3×3~9×9, 초보자 힌트)",
