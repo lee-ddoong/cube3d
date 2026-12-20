@@ -2,7 +2,7 @@
 
 휴대폰에서 손가락으로 돌리는 3D 큐브 퍼즐이에요. 3×3에서 시작해서, 하나를 맞출 때마다 다음 크기가 열려요. 마지막 단계는 9×9예요.
 
-**▶ 바로 하기: https://lee-ddoong.github.io/cube3d/**
+**▶ 바로 하기: https://lee-ddoong.github.io/cube-3d/**
 
 설치는 필요 없어요. 휴대폰 브라우저(아이폰은 사파리, 안드로이드는 크롬)에서 열면 바로 돼요. 홈 화면에 추가하면 앱처럼 쓸 수 있고, 한 번 연 뒤에는 인터넷이 없어도 열려요.
 
@@ -46,8 +46,8 @@
 ## 내 컴퓨터에서 실행하기
 
 ```bash
-git clone https://github.com/lee-ddoong/cube3d.git
-cd cube3d
+git clone https://github.com/lee-ddoong/cube-3d.git
+cd cube-3d
 python3 -m http.server 8080
 ```
 
